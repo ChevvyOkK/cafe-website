@@ -1,0 +1,17 @@
+{
+  "name": "Brew & Co — Specialty Coffee",
+  "short_name": "Brew & Co",
+  "description": "European specialty coffee — order online, book a table, join the club",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a0a00",
+  "theme_color": "#c9a84c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
