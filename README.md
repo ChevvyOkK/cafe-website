@@ -1,5 +1,9 @@
 # Brew & Co — Production Cafe SPA
 
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+
+**Demo:** https://cafe-website-psi-pied.vercel.app
+
 European specialty coffee brand website with auth, ordering, reservations, and loyalty — built with React 19, TypeScript, Vite, Tailwind CSS 4, and Framer Motion.
 
 ## Quick start
